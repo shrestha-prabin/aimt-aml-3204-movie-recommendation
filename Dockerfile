@@ -11,6 +11,8 @@ RUN apt-get update && apt-get install -y \
 
 COPY requirements.txt ./
 COPY src/ ./src/
+COPY data/ ./data/
+COPY models/ ./models/
 
 RUN pip3 install -r requirements.txt
 
